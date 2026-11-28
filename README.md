@@ -3,7 +3,7 @@ Schritt 2. und Schritt 11. für die Fernlehre
 
 Digitale Tragwerksplanung – WS 2026
 
-Hochschule Campus Wien – Masterstudium Bauingenieurwesen
+Hochschule Campus Wien – Masterstudium Bauingenieurwesen - Baumangement
 
 Lehrveranstaltung: 326.115 Digitale Tragwerksplanung Übung
 
